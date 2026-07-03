@@ -1,0 +1,13 @@
+Package: Findrly
+Title: Image Similarity Search Tool
+Version: 0.0.1
+Authors@R: person("AnuskaKeshri", "", email = "keshrianuska@gmail.com", role = c("aut", "cre"))
+Description: A package for finding similar images using PCA and UMAP along with a Shiny interface.
+License: MIT
+Encoding: UTF-8
+RoxygenNote: 7.3.3
+Imports: shiny, jpeg, png, imager, uwot
+NeedsCompilation: no
+Packaged: 2026-04-04 08:57:01 UTC; keshr
+Author: AnuskaKeshri [aut, cre]
+Maintainer: AnuskaKeshri <keshrianuska@gmail.com>
